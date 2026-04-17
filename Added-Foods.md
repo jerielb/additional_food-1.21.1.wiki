@@ -1,10 +1,6 @@
 
-***
 Jollibee based -> 
-
-<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/3dbc165d-8cf0-4943-9ee9-10af9dcef781"/>
-CHICKEN_JOY 
-
+- CHICKEN_JOY <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/3dbc165d-8cf0-4943-9ee9-10af9dcef781"/>
 - JOLLY_SPAGHETTI <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/afd4bd69-e611-456c-862c-3a685c79bab7" />
 - PALABOK <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/2f948e3c-4b8b-42ab-92a8-77697c9aea24" />
 - BURGER_STEAK <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/95c9210d-d48b-4ed6-a4f3-d750a900e23d" />
@@ -18,7 +14,3 @@ CHICKEN_JOY
 
 Street food based -> 
 - FISH_BALL <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/89d21ad4-6e31-43f1-8d0e-497ccb71dd9d" />
-
-***
-
-***
