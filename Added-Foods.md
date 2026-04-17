@@ -1,5 +1,5 @@
 Jollibee based -> 
-- CHICKEN_JOY 
+CHICKEN_JOY 
 <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/3dbc165d-8cf0-4943-9ee9-10af9dcef781"/>
 
 - JOLLY_SPAGHETTI <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/afd4bd69-e611-456c-862c-3a685c79bab7" />
