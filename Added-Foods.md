@@ -1,7 +1,7 @@
 Jollibee based -> 
 With Rice or Pasta:
 - CHICKEN_JOY
-https://raw.githubusercontent.com/jerielb/additional_food-1.21.1/refs/heads/master/src/main/resources/assets/additional_food/textures/item/chicken_joy.png
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/3dbc165d-8cf0-4943-9ee9-10af9dcef781" />
 - JOLLY_SPAGHETTI
 - PALABOK
 - BURGER_STEAK
